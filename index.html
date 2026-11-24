@@ -422,8 +422,12 @@
 
     <footer>
       <div class="container">
-        <p>&copy; 2025 Sep Sarip Hidayattuloh.</p>
+        <p>&copy; <span id="year"></span> Sep Sarip Hidayattuloh.</p>
       </div>
     </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
