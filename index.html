@@ -25,7 +25,12 @@
         />
         <h1>Hai, I'm Sep Sarip Hidayattuloh</h1>
         <p>Machine Learning | Software Development Enthusiast</p>
-        <a href="#projects" class="btn">View Projects</a>
+        <nav class="hero-nav" aria-label="Section navigation">
+          <a href="#skills" class="btn">Skills</a>
+          <a href="#projects" class="btn">Projects</a>
+          <a href="#contributions" class="btn">Open Source</a>
+          <a href="#contact" class="btn">Contact</a>
+        </nav>
       </div>
     </header>
 
@@ -306,9 +311,75 @@
       </div>
     </section>
 
+    <section class="contributions" id="contributions">
+      <div class="container">
+        <h2>Open Source Contributions</h2>
+        <div class="project-card contribution-card">
+          <h3>FlyEnv (xpf0000/FlyEnv)</h3>
+          <div class="project-content">
+            <img
+              class="img-project"
+              src="assets/flyenv-logo.png"
+              alt="FlyEnv Logo"
+            />
+            <div class="project-text">
+              <p>
+                FlyEnv is an open-source, all-in-one cross-platform (macOS,
+                Windows, Linux) local web and development environment manager —
+                a modern alternative to XAMPP, MAMP, and Laragon. My merged
+                contributions:
+              </p>
+              <ul class="contribution-list">
+                <li>
+                  <strong>PR #912 (Merged):</strong> Fixed a Linux installation
+                  bug for <code>cloudflared</code> where the downloaded binary
+                  could not run because it lacked execute permissions, by
+                  automatically setting the executable bit after install.
+                </li>
+                <li>
+                  <strong>PR #870 (Merged):</strong> Completed missing
+                  Indonesian (<code>id</code>) localization entries for the
+                  Podman module (<code>rosettaGlobalTip</code> and
+                  <code>rosettaNeedVersion</code>) so the Indonesian UI stays
+                  consistent with the English locale.
+                </li>
+              </ul>
+              <div class="badges" style="margin: 0.75rem 0">
+                <span class="badge">i18n</span>
+                <span class="badge">Localization</span>
+                <span class="badge">Podman</span>
+                <span class="badge">Cloudflared</span>
+                <span class="badge">Linux</span>
+              </div>
+              <div class="contribution-links">
+                <a
+                  href="https://github.com/xpf0000/FlyEnv"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+                <a
+                  href="https://github.com/xpf0000/FlyEnv/pull/912"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >PR #912</a
+                >
+                <a
+                  href="https://github.com/xpf0000/FlyEnv/pull/870"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >PR #870</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="contact" id="contact">
       <div class="container">
-        <h2>Kontak</h2>
+        <h2>Contact</h2>
         <p>
           Email:
           <a href="mailto:sepsarip1811@gmail.com">sepsarip1811@gmail.com</a>

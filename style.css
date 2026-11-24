@@ -54,6 +54,26 @@ body {
   background: #2ea043;
 }
 
+.btn:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.hero-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.hero-nav .btn {
+  margin-top: 0;
+  padding: 0.65rem 1.15rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
 /* Skills */
 .skills {
   padding: 3rem 1rem;
@@ -153,6 +173,30 @@ body {
   font-style: italic;
 }
 
+/* Open Source Contributions */
+.contributions {
+  padding: 0 1rem 3rem;
+  background-color: #f0f0f0;
+}
+
+.contributions h2 {
+  margin-bottom: 1rem;
+}
+
+.contribution-list {
+  margin: 0.5rem 0 0 1.25rem;
+}
+
+.contribution-list li {
+  margin-bottom: 0.4rem;
+}
+
+.contribution-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 /* Contact */
 .contact {
   padding: 3rem 1rem;
@@ -177,5 +221,10 @@ footer {
   .img-project {
     margin-left: auto;
     margin-right: auto;
+  }
+
+  .hero-nav .btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
   }
 }
