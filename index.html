@@ -326,9 +326,17 @@
               <p>
                 FigCraft is an open-source interface design and prototyping tool
                 written in pure Rust, built as a clean-room reimplementation of
-                collaborative design workflows. My merged contribution:
+                collaborative design workflows. My merged contributions:
               </p>
               <ul class="contribution-list">
+                <li>
+                  <strong>PR #2662 (Merged):</strong> Fixed viewport overflow on
+                  component and Dev Mode variant dropdowns in
+                  <code>ui-egui</code> (<code>component_panel.rs</code>,
+                  <code>dev_mode.rs</code>) by replacing unbounded menus with
+                  height-capped scrollable popups, plus added a regression test
+                  for 50-variant component sets.
+                </li>
                 <li>
                   <strong>PR #2629 (Merged):</strong> Fixed a UI layout bug in
                   <code>ui-egui</code> (<code>dialogs.rs</code>) where the
@@ -350,6 +358,12 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   >GitHub</a
+                >
+                <a
+                  href="https://github.com/storytold/figcraft/pull/2662"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >PR #2662</a
                 >
                 <a
                   href="https://github.com/storytold/figcraft/pull/2629"
